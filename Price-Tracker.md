@@ -68,9 +68,11 @@ class PriceTracker:
             soup = BeautifulSoup(website_html, "html.parser")
             self.product_name = soup.find(id="productTitle").text
             price_of_product = soup.find(name="span", class_="a-price-whole")
+            # extracting numbers from the data collected from website
             self.clean_price = price_of_product.text.replace(',', '')
             self.clean_price = re.search(r"\d+",
-                                         self.clean_price)  # extracting numbers from the data collected from website
+                                         self.clean_price)  
+            
             self.price_checking_func()  # triggers price check and MailMan object if required
 
     # <------Price Checking Function------>
