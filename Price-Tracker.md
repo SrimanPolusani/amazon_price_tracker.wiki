@@ -6,8 +6,8 @@ This web scraping bot routinely monitors the prices of products the user wishes 
 * MailMan object creates a message and sends it to user email
 
 # Tools Used 
-Frameworks & Modules: BeautifulSoup 4, Stmplib, Requests, Regex
-Programming Language: Python 3
+* Frameworks & Modules: BeautifulSoup 4, Stmplib, Requests, Regex
+* Programming Language: Python 3
 
 # Code
 ```Python
