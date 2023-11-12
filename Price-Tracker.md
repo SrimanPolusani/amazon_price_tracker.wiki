@@ -1,5 +1,5 @@
 # Description
-This web scraping bot tracks the price of products user wish to buy every 6 hours. It notifes the user with an email when price is at it's best
+This web scraping bot routinely monitors the prices of products the user wishes to buy, conducting checks every 6 hours. Utilizing web scraping – a technique that extracts data from websites. Upon identifying the a drop in the prizes, the bot notifies the user via email.
 
 ## Classes
 * PriceTracker object takes a dictionary as an argument with keys as product urls and desired cost at which user want to buy as values
@@ -42,8 +42,8 @@ desired_prices = {
 class MailMan:
     def __init__(self):
         self.cdc = ssl.create_default_context()
-        self.from_email = "fakepsyche@gmail.com"
-        self.app_password = "wldd cakd wvke pmsf"
+        self.from_email = "p*********@gmail.com"
+        self.app_password = "**** **** **** ****"
 
     def send_email(self, message: str, to_email):
         with SMTP_SSL("smtp.gmail.com", port=465, context=self.cdc) as server:
